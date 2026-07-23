@@ -1,0 +1,8 @@
+# Maps repositories to standards groups.
+# With only `global`, every repo inherits global/best_practices.md.
+# Example of a group mapping (uncomment and adapt if you split standards later):
+# payments-team:
+#   - "catalogue"
+#   - "front-end"
+global:
+  - "*"

@@ -1,0 +1,23 @@
+# Global Qodo Merge configuration for all repos in this org.
+# Keep minimal: only override what you need (defaults change over time).
+
+[pr_reviewer]
+require_security_review = true
+require_score_review = true
+require_tests_review = true
+require_estimate_effort_to_review = true
+extra_instructions = """
+Pay special attention to:
+- monetary values handled with binary floats
+- hardcoded credentials, API keys, tokens
+- SQL built via string concatenation or f-strings
+- renamed/removed fields or functions in public API contracts
+"""
+
+[pr_description]
+generate_ai_title = true
+add_original_user_description = true
+
+[pr_code_suggestions]
+commitable_code_suggestions = true
+num_code_suggestions_per_chunk = 4
